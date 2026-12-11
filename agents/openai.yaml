@@ -1,0 +1,4 @@
+interface:
+  display_name: "泰语字幕翻译"
+  short_description: "泰语字幕快速整份翻译，或确认资料后逐组翻译并复核接缝"
+  default_prompt: "使用 $thai-sub-translation 处理我提供的泰语 SRT 或 ASS 字幕。"
